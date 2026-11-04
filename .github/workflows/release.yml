@@ -51,7 +51,7 @@ jobs:
       # Raised to v0.38.0 in the 2026-10-09 sweep.
       # Raised to v0.39.0 in the 2026-10-10 sweep.
       # Raised to v0.44.0 in the 2026-10-19 sweep (cajeta-crypto plan Unit 8).
-      cajeta-version: v0.50.0
+      cajeta-version: v0.51.0
       # The full oracle suite: fixture corpus byte-compared against
       # Jinja2-generated references (committed), plus the direct
       # error-path and ownership tests.
